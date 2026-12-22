@@ -26,29 +26,29 @@ The main objective is to demonstrate practical data engineering concepts, distri
 
 ---
 
-## 🔄 Data Architecture & Pipeline
 
-The project follows a structured data pipeline:
+## 🔄 Data Architecture & Pipeline
 
 ```mermaid
 flowchart TD
-    A["🏎️ Formula 1 Source Data<br/>Raw datasets"]
-    B["🥉 01 · Bronze<br/>Raw ingestion"]
-    C["🥈 02 · Silver<br/>Cleaning and transformation"]
-    D["🥇 03 · Gold<br/>Curated analytical datasets"]
-    E["📊 04 · Analysis<br/>SQL analytics and dashboard"]
+    A["<b>🏎️ Formula 1 Source Data</b><br/><br/>Raw datasets"]
+    B["<b>🥉 01 · Bronze</b><br/><br/>Raw ingestion"]
+    C["<b>🥈 02 · Silver</b><br/><br/>Cleaning and transformation"]
+    D["<b>🥇 03 · Gold</b><br/><br/>Curated analytical datasets"]
+    E["<b>📊 04 · Analysis</b><br/><br/>SQL analytics and dashboard"]
 
     A --> B
     B --> C
     C --> D
     D --> E
 
-    style A fill:#263746,stroke:#90A4AE,color:#fff
-    style B fill:#8C552B,stroke:#D99A55,color:#fff
-    style C fill:#59636E,stroke:#B7C0C8,color:#fff
-    style D fill:#8A6A16,stroke:#E5C35B,color:#fff
-    style E fill:#174D70,stroke:#55A8D8,color:#fff
+    style A fill:#263746,stroke:#90A4AE,color:#FFFFFF
+    style B fill:#8C552B,stroke:#D99A55,color:#FFFFFF
+    style C fill:#59636E,stroke:#B7C0C8,color:#FFFFFF
+    style D fill:#8A6A16,stroke:#E5C35B,color:#FFFFFF
+    style E fill:#174D70,stroke:#55A8D8,color:#FFFFFF
 ```
+
 
 ### 🧱 Medallion Architecture
 
