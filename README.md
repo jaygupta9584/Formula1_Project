@@ -30,36 +30,22 @@ The main objective is to demonstrate practical data engineering concepts, distri
 
 ```mermaid
 flowchart TD
-    subgraph Pipeline[" "]
-        direction TB
+    A["<b>🏎️ Formula 1 Source Data</b><br/><br/>Raw datasets"]
+    B["<b>🥉 01 · Bronze</b><br/><br/>Raw ingestion"]
+    C["<b>🥈 02 · Silver</b><br/><br/>Cleaning and transformation"]
+    D["<b>🥇 03 · Gold</b><br/><br/>Curated analytical datasets"]
+    E["<b>📊 04 · Analysis</b><br/><br/>SQL analytics and dashboard"]
 
-        A["<b>Formula 1 Source Data</b><br/>Raw datasets"]
+    A --> B
+    B --> C
+    C --> D
+    D --> E
 
-        B["<b>01 · Bronze</b><br/>Raw ingestion"]
-
-        C["<b>02 · Silver</b><br/>Cleaning and transformation"]
-
-        D["<b>03 · Gold</b><br/>Curated analytical datasets"]
-
-        E["<b>04 · Analysis</b><br/>SQL analytics and dashboard"]
-
-        A --> B
-        B --> C
-        C --> D
-        D --> E
-    end
-
-    classDef endpoint fill:transparent,stroke:transparent,color:#FFFFFF
-    classDef bronze fill:transparent,stroke:#D99A55,stroke-width:1.5px,color:#FFFFFF
-    classDef silver fill:transparent,stroke:#B7C0C8,stroke-width:1.5px,color:#FFFFFF
-    classDef gold fill:transparent,stroke:#E5C35B,stroke-width:1.5px,color:#FFFFFF
-
-    class A,E endpoint
-    class B bronze
-    class C silver
-    class D gold
-
-    style Pipeline fill:transparent,stroke:#444444,stroke-width:1px,color:#FFFFFF
+    style A fill:#263746,stroke:#90A4AE,color:#FFFFFF
+    style B fill:#8C552B,stroke:#D99A55,color:#FFFFFF
+    style C fill:#59636E,stroke:#B7C0C8,color:#FFFFFF
+    style D fill:#8A6A16,stroke:#E5C35B,color:#FFFFFF
+    style E fill:#174D70,stroke:#55A8D8,color:#FFFFFF
 ```
 
 ### 🧱 Medallion Architecture
